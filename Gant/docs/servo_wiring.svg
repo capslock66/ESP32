@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="580" viewBox="0 0 680 580" xmlns:c2pa="http://c2pa.org/manifest">
+<title>ESP32-C3 Super Mini, SG90 servo on GPIO5, start button on GPIO10, full USB-C breakout</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222;font-size:12px}.th{font-size:14px;font-weight:bold}.box{fill:#f4f4f4;stroke:#888}</style>
+<rect width="680" height="580" fill="#ffffff"/>
+<rect class="box" x="36" y="40" width="436" height="136" rx="8"/>
+<text class="th" x="36" y="30" text-anchor="start">USB-C breakout (female: cable in)</text>
+<text class="ts" x="58.0" y="58" text-anchor="middle">A12</text>
+<text class="ts" x="58.0" y="73" text-anchor="middle">GND</text>
+<circle cx="58.0" cy="90" r="3.5" fill="#878787"/>
+<circle cx="58.0" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="58.0" y="153" text-anchor="middle">GND</text>
+<text class="ts" x="58.0" y="168" text-anchor="middle">B1</text>
+<text class="ts" x="93.6" y="58" text-anchor="middle">A11</text>
+<text class="ts" x="93.6" y="73" text-anchor="middle">RX2+</text>
+<circle cx="93.6" cy="90" r="3.5" fill="#878787"/>
+<circle cx="93.6" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="93.6" y="153" text-anchor="middle">TX2+</text>
+<text class="ts" x="93.6" y="168" text-anchor="middle">B2</text>
+<text class="ts" x="129.2" y="58" text-anchor="middle">A10</text>
+<text class="ts" x="129.2" y="73" text-anchor="middle">RX2-</text>
+<circle cx="129.2" cy="90" r="3.5" fill="#878787"/>
+<circle cx="129.2" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="129.2" y="153" text-anchor="middle">TX2-</text>
+<text class="ts" x="129.2" y="168" text-anchor="middle">B3</text>
+<text class="ts" x="164.8" y="58" text-anchor="middle">A9</text>
+<text class="ts" x="164.8" y="73" text-anchor="middle">VBUS</text>
+<circle cx="164.8" cy="90" r="3.5" fill="#878787"/>
+<circle cx="164.8" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="164.8" y="153" text-anchor="middle">VBUS</text>
+<text class="ts" x="164.8" y="168" text-anchor="middle">B4</text>
+<text class="ts" x="200.4" y="58" text-anchor="middle">A8</text>
+<text class="ts" x="200.4" y="73" text-anchor="middle">SBU1</text>
+<circle cx="200.4" cy="90" r="3.5" fill="#878787"/>
+<circle cx="200.4" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="200.4" y="153" text-anchor="middle">CC2</text>
+<text class="ts" x="200.4" y="168" text-anchor="middle">B5</text>
+<text class="ts" x="236.0" y="58" text-anchor="middle">A7</text>
+<text class="ts" x="236.0" y="73" text-anchor="middle">D-</text>
+<circle cx="236.0" cy="90" r="3.5" fill="#878787"/>
+<circle cx="236.0" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="236.0" y="153" text-anchor="middle">D+</text>
+<text class="ts" x="236.0" y="168" text-anchor="middle">B6</text>
+<text class="ts" x="271.6" y="58" text-anchor="middle">A6</text>
+<text class="ts" x="271.6" y="73" text-anchor="middle">D+</text>
+<circle cx="271.6" cy="90" r="3.5" fill="#878787"/>
+<circle cx="271.6" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="271.6" y="153" text-anchor="middle">D-</text>
+<text class="ts" x="271.6" y="168" text-anchor="middle">B7</text>
+<text class="ts" x="307.2" y="58" text-anchor="middle">A5</text>
+<text class="ts" x="307.2" y="73" text-anchor="middle">CC1</text>
+<circle cx="307.2" cy="90" r="3.5" fill="#878787"/>
+<circle cx="307.2" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="307.2" y="153" text-anchor="middle">SBU2</text>
+<text class="ts" x="307.2" y="168" text-anchor="middle">B8</text>
+<text class="ts" x="342.8" y="58" text-anchor="middle">A4</text>
+<text class="ts" x="342.8" y="73" text-anchor="middle">VBUS</text>
+<circle cx="342.8" cy="90" r="3.5" fill="#878787"/>
+<circle cx="342.8" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="342.8" y="153" text-anchor="middle">VBUS</text>
+<text class="ts" x="342.8" y="168" text-anchor="middle">B9</text>
+<text class="ts" x="378.4" y="58" text-anchor="middle">A3</text>
+<text class="ts" x="378.4" y="73" text-anchor="middle">TX1-</text>
+<circle cx="378.4" cy="90" r="3.5" fill="#878787"/>
+<circle cx="378.4" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="378.4" y="153" text-anchor="middle">RX1-</text>
+<text class="ts" x="378.4" y="168" text-anchor="middle">B10</text>
+<text class="ts" x="414.0" y="58" text-anchor="middle">A2</text>
+<text class="ts" x="414.0" y="73" text-anchor="middle">TX1+</text>
+<circle cx="414.0" cy="90" r="3.5" fill="#878787"/>
+<circle cx="414.0" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="414.0" y="153" text-anchor="middle">RX1+</text>
+<text class="ts" x="414.0" y="168" text-anchor="middle">B11</text>
+<text class="ts" x="449.6" y="58" text-anchor="middle">A1</text>
+<text class="ts" x="449.6" y="73" text-anchor="middle">GND</text>
+<circle cx="449.6" cy="90" r="3.5" fill="#878787"/>
+<circle cx="449.6" cy="132" r="3.5" fill="#878787"/>
+<text class="ts" x="449.6" y="153" text-anchor="middle">GND</text>
+<text class="ts" x="449.6" y="168" text-anchor="middle">B12</text>
+<path d="M164.8 90V106H485V480H130" fill="none" stroke="#E24B4A" stroke-width="2"/>
+<path d="M342.8 90V106" fill="none" stroke="#E24B4A" stroke-width="2"/>
+<circle cx="164.8" cy="90" r="4.5" fill="#E24B4A"/>
+<circle cx="342.8" cy="90" r="4.5" fill="#E24B4A"/>
+<circle cx="342.8" cy="106" r="3.5" fill="#E24B4A"/>
+<path d="M58.0 132V118H500V540H130" fill="none" stroke="#854F0B" stroke-width="3"/>
+<path d="M449.6 132V118" fill="none" stroke="#854F0B" stroke-width="3"/>
+<circle cx="58.0" cy="132" r="4.5" fill="#854F0B"/>
+<circle cx="449.6" cy="132" r="4.5" fill="#854F0B"/>
+<circle cx="449.6" cy="118" r="3.5" fill="#854F0B"/>
+<path d="M472 60H590V200" fill="none" stroke="#878787" stroke-width="5"/>
+<text class="ts" x="590" y="48" text-anchor="middle">Male plug into board</text>
+<rect class="box" x="515" y="200" width="150" height="240" rx="8"/>
+<text class="th" x="590" y="222" text-anchor="middle">C3 Super Mini</text>
+<text class="ts" x="522" y="244" text-anchor="start">GPIO5</text>
+<text class="ts" x="522" y="270" text-anchor="start">GPIO6</text>
+<text class="ts" x="522" y="296" text-anchor="start">GPIO7</text>
+<text class="ts" x="522" y="322" text-anchor="start">GPIO8</text>
+<text class="ts" x="522" y="348" text-anchor="start">GPIO9</text>
+<text class="ts" x="522" y="374" text-anchor="start">GPIO10</text>
+<text class="ts" x="522" y="400" text-anchor="start">GPIO20</text>
+<text class="ts" x="522" y="426" text-anchor="start">GPIO21</text>
+<text class="ts" x="658" y="244" text-anchor="end">5V</text>
+<text class="ts" x="658" y="270" text-anchor="end">GND</text>
+<text class="ts" x="658" y="296" text-anchor="end">3V3</text>
+<text class="ts" x="658" y="322" text-anchor="end">GPIO4</text>
+<text class="ts" x="658" y="348" text-anchor="end">GPIO3</text>
+<text class="ts" x="658" y="374" text-anchor="end">GPIO2</text>
+<text class="ts" x="658" y="400" text-anchor="end">GPIO1</text>
+<text class="ts" x="658" y="426" text-anchor="end">GPIO0</text>
+<path d="M665 266H673V540H500" fill="none" stroke="#854F0B" stroke-width="3" stroke-dasharray="7 4"/>
+<text class="ts" x="665" y="562" text-anchor="end">Added wire: C3 GND to common GND</text>
+<path d="M515 240H85V460" fill="none" stroke="#EF9F27" stroke-width="2.5"/>
+<text class="ts" x="300" y="232" text-anchor="middle">GPIO5 signal (orange)</text>
+<path d="M515 370H300V402" fill="none" stroke="#378ADD" stroke-width="2"/>
+<circle cx="300" cy="405" r="3" fill="#378ADD"/>
+<path d="M300 405L318 438" fill="none" stroke="#378ADD" stroke-width="2"/>
+<circle cx="300" cy="442" r="3" fill="#378ADD"/>
+<path d="M300 442V540" fill="none" stroke="#378ADD" stroke-width="2"/>
+<text class="ts" x="286" y="427" text-anchor="end">Start button</text>
+<text class="ts" x="400" y="362" text-anchor="middle">GPIO10</text>
+<path d="M210 480V504M210 518V540" fill="none" stroke="#878787" stroke-width="2"/>
+<path d="M196 505H224M196 517H224" fill="none" stroke="#878787" stroke-width="3"/>
+<text class="ts" x="191" y="502" text-anchor="end">+</text>
+<text class="ts" x="191" y="528" text-anchor="end">−</text>
+<text class="ts" x="230" y="515" text-anchor="start">500 µF</text>
+<circle cx="210" cy="480" r="3.5" fill="#E24B4A"/>
+<circle cx="210" cy="540" r="3.5" fill="#854F0B"/>
+<circle cx="300" cy="540" r="3.5" fill="#854F0B"/>
+<circle cx="500" cy="540" r="3.5" fill="#854F0B"/>
+<rect class="box" x="40" y="460" width="90" height="100" rx="8"/>
+<text class="th" x="85" y="507" text-anchor="middle">SG90</text>
+<text class="ts" x="85" y="526" text-anchor="middle">servo</text>
+<text class="ts" x="136" y="474" text-anchor="start">Red</text>
+<text class="ts" x="136" y="556" text-anchor="start">Brown</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2ZjMyNDRhZi0zYjU0LTRjMDYtYjQ1OC1kM2I5OWI0ZDg5ZjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAEZy3kM6PEhP1a/IXcHHHwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMGM4YzRhNS05MjlkLTRhMDAtOWIwNy0zODhlZjZhZjg4MmJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7MqM00QLAx2vI58NkI2jWQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggodGWglouXUwtN8mLLnoSt0cLwt+YPwN292E7gB8gwJekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDGWaqfEou8xLYYqflZS3NcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAxPBNYb6k8LnFCYcdtED4lbKsXDEw7UPsSrOQjemk2MZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSIjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZmMzI0NGFmLTNiNTQtNGMwNi1iNDU4LWQzYjk5YjRkODlmNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjAzZjcyOTM0LWZkMDEtNGJmZC05MGI3LWQwNDE3YzJmYjU5YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCh0ZaCWi5dTC03yYsuehK3RwvC35g/A3b3YTuAHyDAl6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMjbe9w5bsrLU2VNezS0oUbvXL5RSJ1N7NrlqGUwQXYyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg3LAKMKYuZUaKVEGmTd+rUTShrBk3s5uJeA2lXPg1gQZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQL37jdK9NlD6QJ+D1wC9sk19xVyNf3hUwL3SX3pUtTpsC4EozjY68M6t+iQaqSkRScytIewOe86/foDbydxlf4c=</c2pa:manifest></metadata></svg>
