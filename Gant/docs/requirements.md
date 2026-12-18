@@ -1,10 +1,11 @@
 # Exigences : déclenchement d'un servo (projet « gant »)
 
-Dernière mise à jour : 2026-12-17
+Dernière mise à jour : 2026-12-18
 
 ## Langue
 - Documentation du projet : français.
-- Code et commentaires dans le code : anglais.
+- Code (noms de variables et de fonctions) : anglais.
+- Commentaires dans le code : français.
 
 ## Fonction
 - Un bouton poussoir commande le servo. Ce n'est pas un interrupteur d'alimentation.
