@@ -9,45 +9,101 @@
 
 #include <Arduino.h>
 
-// Broches
+// ---- Broches ----
+
+// Broche GPIO du signal de commande du servo (fil orange du SG90).
 constexpr uint8_t SERVO_PIN = 5;
-constexpr uint8_t BUTTON_PIN = 10;  // relié à GND, actif à l'état bas
 
-// Comportement
-constexpr float MOVE_SPEED_DEG_PER_S = 120.0f;  // même vitesse à l'aller et au retour
-constexpr float PRESS_ANGLE_DEG = 180.0f;
+// Broche GPIO du bouton poussoir, relié à GND : lue à LOW quand le bouton est appuyé
+// (pull-up interne activé dans setup()).
+constexpr uint8_t BUTTON_PIN = 10;
 
-// Calibration du servo : la plage est volontairement réduite pour que le servo ne
-// force pas contre ses butées mécaniques (il tremblait à 500 µs). Si le servo
-// tremble encore, augmenter MIN (par pas de 50 à 100 µs, environ 5 à 9 degrés)
-// ou diminuer MAX. Pour retrouver toute la course, revenir à 500 / 2400.
-constexpr uint32_t SERVO_MIN_PULSE_US = 800;   // position « 0 degré » du programme
-constexpr uint32_t SERVO_MAX_PULSE_US = 2400;  // position « 180 degrés » du programme
+// ---- Comportement ----
+
+// Vitesse du servo, en degrés par seconde, identique à l'aller et au retour.
+// Avec 120, un mouvement de 90 degrés dure environ 0,75 s. Le SG90 ne dépasse guère
+// 600 degrés par seconde : au-delà, il ne suit plus la consigne.
+constexpr float MOVE_SPEED_DEG_PER_S = 120.0f;
+
+// Angle cible, en degrés, tant que le bouton est appuyé. Doit rester compris entre 0 et
+// SERVO_RANGE_DEG (vérifié à la compilation par le static_assert ci-dessous).
+constexpr float PRESS_ANGLE_DEG = 80.0f;
+
+// ---- Calibration du servo ----
+// MIN correspond à 0 degré et MAX à SERVO_RANGE_DEG ; les angles intermédiaires sont
+// interpolés linéairement. MIN est relevé à 800 µs (nominal SG90 : 500 µs) car le servo
+// tremblait contre sa butée mécanique à 500 µs. Si le servo tremble encore à 0 degré,
+// augmenter MIN (par pas de 50 à 100 µs, soit environ 5 à 9 degrés). MAX ne fixe ici que
+// l'échelle : avec PRESS_ANGLE_DEG à 90 degrés, la largeur d'impulsion maximale
+// réellement envoyée est d'environ 1600 µs.
+
+// Largeur d'impulsion, en microsecondes, qui correspond à 0 degré.
+constexpr uint32_t SERVO_MIN_PULSE_US = 800;
+
+// Largeur d'impulsion, en microsecondes, qui correspond à SERVO_RANGE_DEG (échelle).
+constexpr uint32_t SERVO_MAX_PULSE_US = 2400;
+
+// Angle, en degrés, associé à SERVO_MAX_PULSE_US. Borne haute de tous les angles du programme.
 constexpr float SERVO_RANGE_DEG = 180.0f;
 
-// PWM
+// ---- PWM (périphérique LEDC de l'ESP32) ----
+
+// Numéro du canal LEDC utilisé pour le signal du servo.
 constexpr uint8_t PWM_CHANNEL = 0;
+
+// Fréquence du signal PWM, en hertz : 50 Hz est la norme des servos (période de 20 ms).
 constexpr uint32_t PWM_FREQUENCY_HZ = 50;
+
+// Résolution du rapport cyclique, en bits : 14 bits donnent 16384 pas par période,
+// soit environ 1,2 µs par pas.
 constexpr uint8_t PWM_RESOLUTION_BITS = 14;
+
+// Durée d'une période PWM, en microsecondes, déduite de la fréquence (20000 µs à 50 Hz).
 constexpr uint32_t PWM_PERIOD_US = 1000000UL / PWM_FREQUENCY_HZ;
 
-// Temporisation
-constexpr uint32_t UPDATE_INTERVAL_MS = 20;  // un pas par période PWM
-constexpr uint32_t DEBOUNCE_MS = 20;
-constexpr uint32_t STARTUP_SETTLE_MS = 600;  // temps pour atteindre zéro à pleine vitesse
+// ---- Temporisation ----
 
+// Intervalle minimal entre deux pas du servo, en millisecondes : un pas par période PWM,
+// car le servo ne lit qu'une nouvelle consigne toutes les 20 ms.
+constexpr uint32_t UPDATE_INTERVAL_MS = 20;
+
+// Durée, en millisecondes, pendant laquelle la lecture du bouton doit rester stable avant
+// d'être acceptée (filtre anti-rebond).
+constexpr uint32_t DEBOUNCE_MS = 20;
+
+// Pause au démarrage, en millisecondes, pour laisser le servo atteindre la position zéro
+// à sa propre vitesse (le SG90 n'a pas de retour de position).
+constexpr uint32_t STARTUP_SETTLE_MS = 600;
+
+// Vérification à la compilation : l'angle d'appui doit rester dans la plage du servo.
 static_assert(PRESS_ANGLE_DEG >= 0.0f && PRESS_ANGLE_DEG <= SERVO_RANGE_DEG,
               "PRESS_ANGLE_DEG is outside the servo range");
 
-// État du servo
-float currentAngle = 0.0f;   // dernier angle envoyé au servo, en degrés
-uint32_t lastUpdateMs = 0;   // instant du dernier pas du servo
+// ---- État du servo ----
 
-// État du bouton
-bool rawState = false;        // dernière lecture brute (true = appuyé)
-bool buttonPressed = false;   // état filtré anti-rebond (true = appuyé)
-uint32_t rawChangedMs = 0;    // instant du dernier changement brut
-bool waitForRelease = false;  // ignore un bouton déjà maintenu au démarrage
+// Dernier angle envoyé au servo, en degrés (0 au démarrage). Sert de position estimée :
+// le SG90 ne renvoie pas sa position réelle.
+float currentAngle = 0.0f;
+
+// Instant, en millisecondes (millis()), du dernier pas du servo. Sert à calculer le temps
+// écoulé et donc la taille du prochain pas.
+uint32_t lastUpdateMs = 0;
+
+// ---- État du bouton ----
+
+// Dernière lecture brute du bouton, avant filtrage (true = appuyé).
+bool rawState = false;
+
+// État du bouton après filtre anti-rebond (true = appuyé). C'est cet état qui pilote le servo.
+bool buttonPressed = false;
+
+// Instant, en millisecondes (millis()), du dernier changement de la lecture brute.
+// Sert à mesurer la durée de stabilité pour le filtre anti-rebond.
+uint32_t rawChangedMs = 0;
+
+// true tant qu'un bouton déjà maintenu au démarrage n'a pas été relâché : le servo l'ignore
+// pour ne pas bouger sans nouvel appui.
+bool waitForRelease = false;
 
 //----------------------------------------------------------------------------------------------
 /**

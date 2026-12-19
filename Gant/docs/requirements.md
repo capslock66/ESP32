@@ -1,6 +1,6 @@
 # Exigences : déclenchement d'un servo (projet « gant »)
 
-Dernière mise à jour : 2026-12-18
+Dernière mise à jour : 2026-12-19
 
 ## Langue
 - Documentation du projet : français.
@@ -13,14 +13,14 @@ Dernière mise à jour : 2026-12-18
 
 ## Comportement
 1. **Au démarrage** : le programme commande la position zéro. Si le servo n'y est pas déjà, il s'y rend à pleine vitesse (limite du SG90).
-2. **Appui sur le bouton** : le servo avance de 180°. La vitesse et l'angle sont deux constantes.
+2. **Appui sur le bouton** : le servo avance de 90°. La vitesse et l'angle sont deux constantes.
 3. **Relâchement du bouton** : le servo revient à la position zéro, à la même vitesse qu'à l'aller.
 
 ## Constantes du programme
 | Constante              | Rôle                           | Valeur     |
 |------------------------|--------------------------------|------------|
 | `MOVE_SPEED_DEG_PER_S` | Vitesse à l'aller et au retour | À définir  |
-| `PRESS_ANGLE_DEG`      | Angle d'avance à l'appui       | 180        |
+| `PRESS_ANGLE_DEG`      | Angle d'avance à l'appui       | 90         |
 
 ## Matériel
 - ESP32-C3 Super Mini (2x8 broches, USB-C)
@@ -52,5 +52,5 @@ Dernière mise à jour : 2026-12-18
 
 ## À définir
 - Valeur de la vitesse
-- Relâchement avant d'atteindre 180° : retour immédiat (proposition) ou fin de l'aller
+- Relâchement avant d'atteindre 90° : retour immédiat (proposition) ou fin de l'aller
 - Bouton déjà enfoncé au démarrage : comportement attendu
